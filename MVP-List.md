@@ -16,15 +16,7 @@ Logged in users can create boards
 Users can view other users boards
 Logged in users can edit their existing boards but not other user's boards
 
-4. Likes (04/10/2018, 2 days)
+4.Pins (04/10/2018, 2 days)
 
-Logged in users can 'like' chirps
-The like count is displayed for each chirp
-5. Dashboard and Profile (04/11/2018, 1 day)
+Logged in users can 'pin' images to their boards
 
-Users have a private dashboard of other user's chirps
-Users have a public profile of their own chirps
-6. Search Users (04/12/2018, 1 day)
-
-Users can search for other users through text to see that user's profile
-7. Production README (04/13/2018, 0.5 days)
