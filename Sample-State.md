@@ -30,6 +30,8 @@
       50: {
         id: 50,
         username: "modern_decor91",
+        email: "hello@email.com"
+        fullName: "Catherine Vidos"
         followingIds: [15, 190, 788],
         followerIds: [65, 119, 32, 71],
         imgUrl: "optional photo link here!",       
@@ -37,6 +39,7 @@
     },
   ui: {
     loading: true/false
+    modal: login modal
   },
   errors: {
     login: ["Incorrect username/password combination"],
