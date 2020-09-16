@@ -1,42 +1,60 @@
 Root
+
  App
+
  NavBar
+
  (main components)
+
  Footer
+
 
 
 The following routes, defined in App, will render components between NavBar and Footer.
 
-/
-- Splash
+`/`
+`- Splash`
 
-/login
-- SessionForm
-/signup
-- SessionForm
+`/login`
+`- SessionForm`
+`/signup`
+`- SessionForm`
 
-/feed
-- DiscoverNewPins
+`/feed`
+`- DiscoverNewPins`
 
-/users/:userId
-- ProfileComponent
-- BoardIndex
--BoardIndexItem
+`/users/:userId`
 
-/users/boards
-- NewBoardForm
+`- ProfileComponent`
 
-/users/pins
-- PinIndex
--PinIndexItem
--CreatePin
+`- BoardIndex`
 
-/users/pins/:pinId
-- EditPin
-- DeletePin
+`-BoardIndexItem`
 
-/users/followers
-- ShowFollower
+`/users/boards`
 
-/users/following
-- ShowFollowing
+`- NewBoardForm`
+
+`/users/pins`
+
+`- PinIndex`
+
+`-PinIndexItem`
+
+`-CreatePin`
+
+
+`/users/pins/:pinId`
+
+`- EditPin`
+
+`- DeletePin`
+
+`/users/followers`
+
+`- ShowFollower`
+
+`/users/following`
+
+`- ShowFollowing`
+
