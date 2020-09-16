@@ -18,7 +18,7 @@
 
 `DELETE /api/session - log out`
 
-boards
+# boards
 
 `GET /api/boards/:id - returns board`
 
@@ -28,7 +28,7 @@ boards
 
 `DELETE /api/boards/:id - remove a board`
 
-pins
+# pins
 
 `GET /api/pins - returns relevant pins (filtered by data/params)`
 
