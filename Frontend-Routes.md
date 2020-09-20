@@ -17,9 +17,11 @@ The following routes, defined in App, will be children of the Main Component.
 
 - `/users/:userId`
 
--`users/:userId/pin_build`
+- `users/:userId/pin_build`
 
--`users/:userId/board_build`
+- `users/:userId/board_build`
+
+
 
 `-BoardIndexItem`
 
