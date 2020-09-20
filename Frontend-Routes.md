@@ -5,7 +5,7 @@
     - Footer
 
 
-The following routes, defined in App, will render components between NavBar and Footer.
+The following routes, defined in App, will be children of the Main Component.
 
 - `/`
   - `- Splash`
