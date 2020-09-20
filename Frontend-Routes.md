@@ -14,9 +14,8 @@ The following routes, defined in App, will be children of the Main Component.
      - `SignupForm`
 
 - `/feed`
-`- DiscoverNewPins`
 
-`/users/:userId`
+- `/user/profile`
 
 `- ProfileComponent`
 
