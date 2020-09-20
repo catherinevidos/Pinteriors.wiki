@@ -50,7 +50,7 @@ Welcome to the Pinteriors wiki!
 | created_at  | date, time  | not null  |
 | updated_at  | date, time  | not null  |
 
-## followers
+## follow
 
 |  column name  | data type     |    details   |
 | ------------- | ------------- | -------------
