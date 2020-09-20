@@ -10,9 +10,8 @@ The following routes, defined in App, will be children of the Main Component.
 - `/`
   - `Splash`
   - `Modal`
-    - `SessionForm`
-      - `LoginForm`
-      - `SignupForm`
+     - `LoginForm`
+     - `SignupForm`
 
 - `/feed`
 `- DiscoverNewPins`
