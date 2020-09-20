@@ -16,39 +16,14 @@ The following routes, defined in App, will be children of the Main Component.
 - `/feed`
 
 - `/users/:userId`
+  - Modal 
+   - `Following`
+   - `Followers`
 
 - `users/:userId/pin_build`
 
 - `users/:userId/board_build`
 
+- `users/:userId/boardId`
 
-
-`-BoardIndexItem`
-
-`/users/boards`
-
-`- NewBoardForm`
-
-`/users/pins`
-
-`- PinIndex`
-
-`-PinIndexItem`
-
-`-CreatePin`
-
-
-`/users/pins/:pinId`
-
-`- EditPin`
-
-`- DeletePin`
-
-`/users/followers`
-
-`- ShowFollower`
-
-`/users/following`
-
-`- ShowFollowing`
-
+- `users/:userId/PinId`
