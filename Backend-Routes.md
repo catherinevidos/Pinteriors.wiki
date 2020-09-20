@@ -38,4 +38,4 @@
 
 `PATCH /api/pins/:id - edit a pin`
 
-`DELETE /api/pins/:id - remove a pin`
+`DELETE /api/pins/board:id - remove a pin` 
