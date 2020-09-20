@@ -8,7 +8,8 @@
 The following routes, defined in App, will be children of the Main Component.
 
 - `/`
-  - Modal 
+  - `Splash`
+  - `Modal`
     - `SessionForm`
       - `LoginForm`
       - `SignupForm`
