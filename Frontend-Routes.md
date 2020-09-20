@@ -10,10 +10,11 @@ The following routes, defined in App, will render components between NavBar and 
 - `/`
   - `- Splash`
 
-`/login`
-`- SessionForm`
-`/signup`
-`- SessionForm`
+- Modal 
+  - `/login`
+  - `- SessionForm`
+  - `/signup`
+  - `- SessionForm`
 
 `/feed`
 `- DiscoverNewPins`
