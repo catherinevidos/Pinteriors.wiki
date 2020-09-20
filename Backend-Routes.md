@@ -20,8 +20,6 @@
 
 # boards
 
-`GET /api/boards/:boardId - returns specific board AND all pins associated with that board`
-
 `GET /api/boards - returns all boards`
 
 `POST /api/board - creates a board`
