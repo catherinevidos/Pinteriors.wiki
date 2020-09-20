@@ -22,6 +22,8 @@
 
 `GET /api/boards/:id - returns board`
 
+`GET /api/boards - returns all boards`
+
 `POST /api/board - creates a board`
 
 `PATCH /api/boards/:id - edit a board`
