@@ -15,11 +15,11 @@ The following routes, defined in App, will be children of the Main Component.
 
 - `/feed`
 
-- `/user/profile`
+- `/users/:userId`
 
-`- ProfileComponent`
+-`users/:userId/pin_build`
 
-`- BoardIndex`
+-`users/:userId/board_build`
 
 `-BoardIndexItem`
 
