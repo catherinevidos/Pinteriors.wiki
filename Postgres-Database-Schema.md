@@ -30,6 +30,8 @@ Welcome to the Pinteriors wiki!
 | created_at  | date, time  | not null  |
 | updated_at  | date, time  | not null  |
 
+* index on user_id
+
 ## pins
 
 |  column name  | data type     |    details   |
@@ -42,6 +44,8 @@ Welcome to the Pinteriors wiki!
 | created_at  | date, time  | not null  |
 | updated_at  | date, time  | not null  |
 
+* index on user_id
+
 ## join_pins_boards
 
 |  column name  | data type     |    details   |
@@ -52,6 +56,9 @@ Welcome to the Pinteriors wiki!
 | created_at  | date, time  | not null  |
 | updated_at  | date, time  | not null  |
 
+* index on pin_id, unique: true
+* index on board_id, unique: true
+
 ## follow
 
 |  column name  | data type     |    details   |
@@ -61,3 +68,6 @@ Welcome to the Pinteriors wiki!
 | following_id | string not null | indexed |
 | created_at  | date, time  | not null  |
 | updated_at  | date, time  | not null  |
+
+* index on follower_id
+* index on following_id
