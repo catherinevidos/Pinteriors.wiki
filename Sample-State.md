@@ -33,7 +33,9 @@
         id: 50,
         username: "modern_decor91",
         email: "hello@email.com"
-        fullName: "Catherine Vidos"
+        firstName: "Catherine"
+        lastName: "Vidos"
+        gender: "F"
         followingIds: [15, 190, 788],
         followerIds: [65, 119, 32, 71],
         imgUrl: "optional photo link here!",       
