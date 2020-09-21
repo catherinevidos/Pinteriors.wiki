@@ -7,6 +7,7 @@
         title: "Inspo",
         description: "home remodel 2021",
         userId: 47,
+        pinIds: [155, 81, 90, 32, 93, 44],
         followerIds: [198, 299, 870],
       },
       2: {
@@ -14,6 +15,7 @@
        title: "Bedroom ideas",
        description: "",
        userId: 902,
+       pinIds: [10, 18, 66, 54, 302],
        followerIds: [],
       },
     },
